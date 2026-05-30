@@ -1,0 +1,20 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "image-studio",
+  "outputfilename": "image-studio",
+  "frontend:install": "npm ci",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "蓝鹰AI",
+    "email": ""
+  },
+  "info": {
+    "companyName": "蓝鹰AI",
+    "productName": "蓝鹰AI",
+    "productVersion": "0.1.5",
+    "copyright": "Copyright © 2026 蓝鹰AI",
+    "comments": "蓝鹰AI图片生成/编辑桌面客户端"
+  }
+}

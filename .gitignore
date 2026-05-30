@@ -1,0 +1,8 @@
+node_modules/
+frontend/node_modules/
+*.exe
+build/bin/
+.DS_Store
+*.log
+.gobin/
+tmp/
